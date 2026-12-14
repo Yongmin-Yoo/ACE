@@ -1,0 +1,26 @@
+# Adaptive Routing, Calibration, and Cost Protocol (Section 4.2, Appendix D.3, I, J)
+routing:
+  entropy_mode: "binary"             # "binary" (Eq. 4, main) or "k_plus_1" (Appendix H ablation)
+  tradeoff_lambda: 0.25              # lambda in Eq. 5: argmax(F(gamma) - lambda * gamma)
+  gamma_min: 0.0
+  gamma_max: 0.50
+  gamma_step: 0.01
+  # Optional fixed escalation ratio override (paper operating point: 0.20, tau ~ 0.0762)
+  target_escalation_rate: null
+
+sensitivity:
+  escalation_ratios: [0.10, 0.20, 0.30, 0.40, 0.50]
+
+cost:
+  hourly_rate_usd: 3.00              # On-demand NVIDIA H100 rate (Appendix D.3, Eq. 8)
+  scale_claims: 1000000
+
+ecological_validity:
+  pass_to_fail_ratio: 9.0            # 9:1 Pass:Fail industrial simulation (Appendix J)
+  num_resamples: 100
+  seed: 42
+
+bootstrap:
+  num_resamples: 10000               # Section 5.1 bootstrap CIs
+  confidence_level: 0.95
+  seed: 42

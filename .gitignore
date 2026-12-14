@@ -1,0 +1,42 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model checkpoints, weights, and caches
+checkpoints/
+model_cache/
+outputs/
+results/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Datasets (not bundled in repository; root-level only so src/ace/data/ stays tracked)
+/data/
+*.csv
+*.parquet
+*.arrow
+*.jsonl
+!examples/sample_claims.jsonl
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+wandb/
+logs/

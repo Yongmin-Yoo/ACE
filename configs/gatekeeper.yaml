@@ -1,0 +1,26 @@
+# Stage 1 Gatekeeper Configuration (Appendix D.1, Table 7)
+# Unified Categorical Projection over K+1 = 6 classes (Pass + 5 MPEP error types)
+model:
+  # Domain-adapted PatentBERT checkpoint (configurable to any HF BERT-family encoder,
+  # e.g., anferico/bert-for-patents, AI-Growth-Lab/PatentSBERTa, bert-base-uncased,
+  # nlpaueb/legal-bert-base-uncased, allenai/longformer-base-4096)
+  base_model: "anferico/bert-for-patents"
+  mode: "unified"          # "unified" (K+1 = 6 classes, main) or "binary" (Appendix H ablation)
+  num_classes: 6
+  dropout: 0.1
+  max_length: 512
+
+training:
+  batch_size: 32
+  learning_rate: 2.0e-5
+  epochs: 5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  bf16: true
+  seed: 42
+  num_workers: 4
+
+cross_validation:
+  n_folds: 5               # Stratified 5-fold CV (Section 5, Appendix J)
+  stratify_by: "error_type"
