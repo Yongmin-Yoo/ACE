@@ -2,11 +2,19 @@
 
 # ACE: Adaptive Cost-Efficient Evaluation for Reliable Patent Claim Generation
 
-[![Venue](https://img.shields.io/badge/EMNLP_2026-Findings-1F6FEB?style=for-the-badge)](https://github.com/Yongmin-Yoo/ACE)
-[![Framework](https://img.shields.io/badge/Framework-ACE_Hybrid-6F42C1?style=for-the-badge)](#architecture-at-a-glance)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](pyproject.toml)
+[![Venue](https://img.shields.io/badge/EMNLP_2026-Findings-1F6FEB?style=for-the-badge)](https://aclanthology.org/2026.findings-emnlp.1386/)
+[![PDF](https://img.shields.io/badge/ACL_Anthology-PDF-B31B1B?style=for-the-badge)](https://aclanthology.org/2026.findings-emnlp.1386.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2604.04295-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.04295)
 [![Tests](https://img.shields.io/badge/Offline_Tests-14%20Passing-2EA44F?style=for-the-badge)](tests/test_suite.py)
 [![License](https://img.shields.io/badge/License-MIT-555555?style=for-the-badge)](LICENSE)
+
+<br>
+
+**Accepted to *Findings of the Association for Computational Linguistics: EMNLP 2026***  
+<sub>Budapest, Hungary · October 24–29, 2026 · Pages 29501–29518 · DOI: [`10.18653/2026.findings-emnlp.1386`](https://doi.org/10.18653/2026.findings-emnlp.1386)</sub>
+
+[**Yongmin Yoo**](https://yongmin-yoo.github.io/), **Qiongkai Xu**, **Longbing Cao**  
+<sub>Frontier AI Research Centre · School of Computing, FSE · Macquarie University</sub>
 
 <br>
 
@@ -23,19 +31,19 @@ threshold transfers directly to genuine USPTO §112(b) rejections
 
 <br>
 
-[**Overview**](#why-ace)
+[**ACL Anthology**](https://aclanthology.org/2026.findings-emnlp.1386/)
+&nbsp;&nbsp;•&nbsp;&nbsp;
+[**Paper PDF**](https://aclanthology.org/2026.findings-emnlp.1386.pdf)
+&nbsp;&nbsp;•&nbsp;&nbsp;
+[**arXiv**](https://arxiv.org/abs/2604.04295)
 &nbsp;&nbsp;•&nbsp;&nbsp;
 [**Quick Start**](#quick-start)
 &nbsp;&nbsp;•&nbsp;&nbsp;
 [**Main Results**](#main-results)
 &nbsp;&nbsp;•&nbsp;&nbsp;
-[**Controlled Analyses**](#controlled-analyses)
-&nbsp;&nbsp;•&nbsp;&nbsp;
 [**Reproducing**](#reproducing-the-pipeline)
 &nbsp;&nbsp;•&nbsp;&nbsp;
-[**Citation**](#citation)
-&nbsp;&nbsp;•&nbsp;&nbsp;
-[**License**](LICENSE)
+[**Citation**](#paper-and-citation)
 
 </div>
 
@@ -494,20 +502,39 @@ Notable files:
 
 ---
 
-## Citation
+## Paper and citation
 
-If you find this work or codebase useful, please cite our EMNLP 2026 Findings
-paper:
+This repository hosts the official implementation for:
+
+> **Adaptive Cost-Efficient Evaluation for Reliable Patent Claim Generation**  
+> Yongmin Yoo, Qiongkai Xu, and Longbing Cao  
+> *Findings of the Association for Computational Linguistics: EMNLP 2026*, pages 29501–29518, Budapest, Hungary, October 2026.
+
+- **ACL Anthology**: [https://aclanthology.org/2026.findings-emnlp.1386/](https://aclanthology.org/2026.findings-emnlp.1386/)
+- **Direct PDF**: [https://aclanthology.org/2026.findings-emnlp.1386.pdf](https://aclanthology.org/2026.findings-emnlp.1386.pdf)
+- **arXiv Preprint**: [https://arxiv.org/abs/2604.04295](https://arxiv.org/abs/2604.04295)
+- **DOI**: [`10.18653/2026.findings-emnlp.1386`](https://doi.org/10.18653/2026.findings-emnlp.1386)
+- **ISBN**: `979-8-89176-462-0`
 
 ~~~bibtex
 @inproceedings{yoo-etal-2026-adaptive,
     title = "Adaptive Cost-Efficient Evaluation for Reliable Patent Claim Generation",
-    author = "Yoo, Yongmin and Xu, Qiongkai and Cao, Longbing",
-    booktitle = "Findings of the Association for Computational Linguistics: EMNLP 2026",
+    author = "Yoo, Yongmin  and
+      Xu, Qiongkai  and
+      Cao, Longbing",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
     month = oct,
     year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.1386/",
+    doi = "10.18653/2026.findings-emnlp.1386",
     pages = "29501--29518",
-    publisher = "Association for Computational Linguistics"
+    ISBN = "979-8-89176-462-0"
 }
 ~~~
 
@@ -519,13 +546,13 @@ This codebase is released under the [MIT License](LICENSE).
 
 <div align="center">
 
-**ACE · Adaptive Cost-Efficient Evaluation for Patent Claim Validation**
+**ACE · EMNLP 2026 Findings · Adaptive Cost-Efficient Evaluation for Patent Claim Validation**
 
-[Overview](#why-ace)
+[ACL Anthology](https://aclanthology.org/2026.findings-emnlp.1386/)
 &nbsp;•&nbsp;
-[Results](#main-results)
+[PDF](https://aclanthology.org/2026.findings-emnlp.1386.pdf)
 &nbsp;•&nbsp;
-[Reproducing](#reproducing-the-pipeline)
+[arXiv](https://arxiv.org/abs/2604.04295)
 &nbsp;•&nbsp;
 [Tests](tests/test_suite.py)
 &nbsp;•&nbsp;
