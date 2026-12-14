@@ -4,7 +4,6 @@
 
 [![Venue](https://img.shields.io/badge/EMNLP_2026-Findings-1F6FEB?style=for-the-badge)](https://aclanthology.org/2026.findings-emnlp.1386/)
 [![PDF](https://img.shields.io/badge/ACL_Anthology-PDF-B31B1B?style=for-the-badge)](https://aclanthology.org/2026.findings-emnlp.1386.pdf)
-[![arXiv](https://img.shields.io/badge/arXiv-2604.04295-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.04295)
 [![Tests](https://img.shields.io/badge/Offline_Tests-14%20Passing-2EA44F?style=for-the-badge)](tests/test_suite.py)
 [![License](https://img.shields.io/badge/License-MIT-555555?style=for-the-badge)](LICENSE)
 
@@ -34,8 +33,6 @@ threshold transfers directly to genuine USPTO §112(b) rejections
 [**ACL Anthology**](https://aclanthology.org/2026.findings-emnlp.1386/)
 &nbsp;&nbsp;•&nbsp;&nbsp;
 [**Paper PDF**](https://aclanthology.org/2026.findings-emnlp.1386.pdf)
-&nbsp;&nbsp;•&nbsp;&nbsp;
-[**arXiv**](https://arxiv.org/abs/2604.04295)
 &nbsp;&nbsp;•&nbsp;&nbsp;
 [**Quick Start**](#quick-start)
 &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -512,7 +509,6 @@ This repository hosts the official implementation for:
 
 - **ACL Anthology**: [https://aclanthology.org/2026.findings-emnlp.1386/](https://aclanthology.org/2026.findings-emnlp.1386/)
 - **Direct PDF**: [https://aclanthology.org/2026.findings-emnlp.1386.pdf](https://aclanthology.org/2026.findings-emnlp.1386.pdf)
-- **arXiv Preprint**: [https://arxiv.org/abs/2604.04295](https://arxiv.org/abs/2604.04295)
 - **DOI**: [`10.18653/2026.findings-emnlp.1386`](https://doi.org/10.18653/2026.findings-emnlp.1386)
 - **ISBN**: `979-8-89176-462-0`
 
@@ -551,8 +547,6 @@ This codebase is released under the [MIT License](LICENSE).
 [ACL Anthology](https://aclanthology.org/2026.findings-emnlp.1386/)
 &nbsp;•&nbsp;
 [PDF](https://aclanthology.org/2026.findings-emnlp.1386.pdf)
-&nbsp;•&nbsp;
-[arXiv](https://arxiv.org/abs/2604.04295)
 &nbsp;•&nbsp;
 [Tests](tests/test_suite.py)
 &nbsp;•&nbsp;
